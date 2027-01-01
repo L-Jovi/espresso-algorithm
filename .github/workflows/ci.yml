@@ -100,7 +100,7 @@ jobs:
       # repository settings.
       - name: Render the social preview card
         run: google-chrome --headless=new --hide-scrollbars --window-size=1280,640 --screenshot="$PWD/_site/social-preview.png" http://127.0.0.1:8080/assets/social-preview.html
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
           path: _site
